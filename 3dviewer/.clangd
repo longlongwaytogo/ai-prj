@@ -1,0 +1,12 @@
+CompileFlags:
+  Add:
+    - -std=c++17
+    - -Ithird_party/glad/include
+    - -Ithird_party/glfw/include
+    - -Ithird_party/glm
+    - -Ithird_party/imgui
+    - -Ithird_party/imgui/backends
+    - -Ithird_party/stb
+    - -Ithird_party/assimp/include
+    - -Isrc
+  Compiler: clang++
